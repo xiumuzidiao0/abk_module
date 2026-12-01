@@ -5,16 +5,10 @@ and DroidSpaces-recommended defconfig options by writing these options to the
 active GKI defconfig:
 
 ```text
-CONFIG_USER_NS=y
-CONFIG_NETFILTER_XT_TARGET_REJECT=y
-CONFIG_NETFILTER_XT_TARGET_LOG=y
-CONFIG_NETFILTER_XT_MATCH_RECENT=y
-CONFIG_IP_SET=y
-CONFIG_IP_SET_HASH_IP=y
-CONFIG_IP_SET_HASH_NET=y
-CONFIG_NETFILTER_XT_SET=y
-CONFIG_TMPFS_POSIX_ACL=y
-CONFIG_TMPFS_XATTR=y
+CONFIG_CGROUP_PIDS=y
+CONFIG_CFS_BANDWIDTH=y
+CONFIG_BLK_DEV_THROTTLING=y
+CONFIG_BRIDGE_NETFILTER=y
 ```
 
 Use it as a `before_build` custom external module. The ABK workflow executes
